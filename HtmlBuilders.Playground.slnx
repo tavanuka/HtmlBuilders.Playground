@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/Solution items/">
+    <File Path="README.md" />
+  </Folder>
   <Project Path="HtmlBuilders.Playground/HtmlBuilders.Playground.csproj" />
+  <Project Path="HtmlBuilders.Shared/HtmlBuilders.Shared.csproj" />
 </Solution>
